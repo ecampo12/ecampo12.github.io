@@ -30,6 +30,9 @@ gleam test
    each push to `master`. If your default branch has a different name, update
    the workflow's branch filter.
 
+After changing the Pages source, push a commit to `master` or run **Deploy to
+GitHub Pages** from the repository's **Actions** tab to publish the site.
+
 ## Customize
 
 - Edit the page markup in `src/site.gleam`.
