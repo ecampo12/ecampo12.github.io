@@ -1,1 +1,24 @@
-Hello World
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A simple, welcoming home on the web — written in Gleam and published with GitHub Pages."
+    />
+    <meta name="theme-color" content="#f4f6f1" />
+    <title>Gleam Site — A small site, ready to grow</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <noscript>This site needs JavaScript enabled to display its Gleam-powered page.</noscript>
+    </div>
+    <script type="module">
+      import { main } from "./build/dev/javascript/site/site.mjs";
+
+      document.getElementById("app").innerHTML = main();
+    </script>
+  </body>
+</html>
