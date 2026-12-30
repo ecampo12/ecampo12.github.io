@@ -80,6 +80,8 @@ pub fn main() -> String {
       <span class='next-decoration' aria-hidden='true'>g.</span>
     </section>
 
+  </main>
+
   <footer class='site-footer'>
     <a class='wordmark' href='#top' aria-label='Back to top'>
       <span class='wordmark-icon' aria-hidden='true'>G</span>
